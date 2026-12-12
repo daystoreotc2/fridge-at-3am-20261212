@@ -28,10 +28,11 @@ panels. Fourteen concepts were scored; see `SUMMARY.md` (champion 93/100).
 
 ## Running it
 
-`node main.ts` with `MAKEFUN_OUTPUT_DIR` set copies `entry.png` into that
-directory and prints its size and dimensions. Node standard library only,
-no network, no randomness, identical bytes on every run. The image is
-1024×757 px, under the 1024×1024 / 1 MiB image gate.
+`node main.ts` with `MAKEFUN_OUTPUT_DIR` set draws the scene
+procedurally (stdlib zlib PNG encoder, no embedded image) and writes
+`entry.png` into that directory. No network, no randomness, identical
+bytes on every run. The image is 1024×757 px, under the 1024×1024 /
+1 MiB image gate.
 
 ---
 
